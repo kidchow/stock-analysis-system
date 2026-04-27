@@ -1,0 +1,9 @@
+{
+  "name": "stock-analysis-system",
+  "version": 1,
+  "build": {
+    "dockerfile": "Dockerfile",
+    "context": "."
+  },
+  "zeroDowntime": true
+}

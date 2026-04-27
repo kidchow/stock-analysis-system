@@ -1,0 +1,15 @@
+# 敏感文件不上传
+.env
+*.db
+
+# 本地构建产物
+frontend/dist/
+frontend/node_modules/
+backend/__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.idea/
+.vscode/
+*.swp
